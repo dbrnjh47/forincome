@@ -1,0 +1,96 @@
+.select2-container--default .select2-selection--single {
+    cursor: pointer;
+    transition: all .5s;
+    padding: 0px 6px;
+    border: none;
+    background: #13261D;
+    border-radius: 9px;
+}
+
+.select2-container .select2-selection--single {
+    height: 50px;
+    padding: 12px 20px;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow b {
+    border-color: #888 transparent transparent transparent;
+    border-style: solid;
+    border-width: 5px 4px 0 4px;
+    height: 0;
+    left: 50%;
+    margin-left: -18px;
+    margin-top: 8px;
+    position: absolute;
+    top: 50%;
+    width: 0;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    font-family: 'HelveticaNeueCyr', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 18px;
+    color: #FFFFFF;
+    padding-top: 4px;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow b {
+    width: 12px;
+    height: 9px;
+    transition: 1s;
+    background: url("/img/vivod/vivod_arrow.svg") 0 0 / 100% 100% no-repeat;
+    border: 0;
+}
+
+.select2-container--default.select2-container--open .select2-selection--single .select2-selection__arrow b {
+    transform: rotate(180deg);
+}
+
+.select2-dropdown {
+    background: #191828;
+    border: 1px solid rgba(77, 255, 162, 0.1);
+     !important;
+    border-radius: 6px !important;
+    outline: none;
+    margin-top: 5px;
+}
+
+.select2-container--default .select2-results > .select2-results__options {
+    padding: 10px;
+    background: #040E09;
+}
+
+.select2-container--default .select2-results__option[aria-selected=true] {
+    background: #040E09;
+    color: #fff;
+    font-family: 'HelveticaNeueCyr', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 18px;
+    padding-left: 20px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+    color: #FFFFFF;
+}
+
+.select2-results__option {
+    background: #040E09;
+    color: #fff;
+    font-family: 'HelveticaNeueCyr', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 18px;
+    padding-left: 20px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+    color: #FFFFFF;
+}
+
+.select2-container--default .select2-results__option--highlighted[aria-selected] {
+    background: #13261D;
+    border-radius: 16px;
+    color: #fff;
+}
